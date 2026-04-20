@@ -25,3 +25,5 @@ This project is a Python-based unit converter with a graphical user interface bu
 - Add more conversion categories
 - Improve UI styling
 - Export conversion history
+## Output
+![App Screenshot](image.png)
